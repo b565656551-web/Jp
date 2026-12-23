@@ -8,6 +8,13 @@
 - [外部 GitHub 公開資源與授權說明](resources/N2-N1-resources.md)
 - [N2→N1 綜合模擬考 01](mock-exams/N2-to-N1-mock-01.md)
 
+## N2 專區
+
+- [N2 中文整理導讀](N2-study-guide.md)
+- [OpenJLPT N2 詞彙資料（1,778 筆）](sources/openjlpt-n2/vocab-n2.json)
+- [OpenJLPT N2 漢字資料（398 字）](sources/openjlpt-n2/kanji-n2.json)
+- [OpenJLPT N2 文法資料（123 項）](sources/openjlpt-n2/grammar-n2.json)
+
 ## 基礎複習
 
 - [N3 文法](grammar/N3-grammar.md)
